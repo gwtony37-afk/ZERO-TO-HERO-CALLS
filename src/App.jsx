@@ -3,7 +3,7 @@ import {motion} from "framer-motion";
 import {Activity,ArrowUpRight,Send,BarChart3,ShieldCheck,BookOpen,Target,Menu,X,ChevronDown,CheckCircle2,Zap,LineChart} from "lucide-react";
 
 // Replace this placeholder with your actual public Telegram channel URL.
-const TELEGRAM_URL="https://t.me/YOUR_CHANNEL_USERNAME";
+const TELEGRAM_URL="https://t.me/+E3voxkLwUkI2OTMx";
 const fade={hidden:{opacity:0,y:22},show:{opacity:1,y:0,transition:{duration:.6,ease:[.22,1,.36,1]}}};
 const features=[
  [BarChart3,"NIFTY market updates","Follow key NIFTY movements and educational market-level analysis."],
