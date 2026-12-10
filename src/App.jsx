@@ -46,7 +46,7 @@ export default function App(){
    <button className="rounded-lg border border-white/10 p-2 md:hidden" onClick={()=>setMenu(!menu)} aria-label="Toggle menu">{menu?<X/>:<Menu/>}</button>
   </nav>{menu&&<div className="border-t border-white/10 bg-ink p-5 md:hidden">{links.map(([l,h])=><a key={l} href={h} onClick={()=>setMenu(false)} className="block py-3">{l}</a>)}<a href={TELEGRAM_URL} onClick={join} className="btn mt-3 w-full">Join Telegram <ArrowUpRight size={16}/></a></div>}</header>
   <main className="relative z-10">
-   <section id="home" className="mx-auto grid min-h-[740px] max-w-7xl items-center gap-14 px-5 pb-20 pt-36 lg:grid-cols-2 lg:px-8">
+   <section id="home" className="mx-auto grid min-h-[680px] max-w-7xl items-center gap-8 px-5 pb-16 pt-28 md:grid-cols-2 md:gap-10 lg:min-h-[740px] lg:gap-14 lg:px-8">
     <motion.div initial="hidden" animate="show" transition={{staggerChildren:.12}}>
      <motion.div variants={fade} className="mb-7 inline-flex items-center gap-2 rounded-full border border-neon/25 bg-neon/[.07] px-4 py-2 text-xs font-semibold text-neon"><span className="dot"/> FREE TRADING COMMUNITY</motion.div>
      <motion.h1 variants={fade} className="text-5xl font-black leading-[1.05] tracking-[-.055em] sm:text-6xl lg:text-7xl">TRADE SMARTER.<br/><span className="text-neon" style={{textShadow:"0 0 35px #00f5a040"}}>STAY INFORMED.</span></motion.h1>
